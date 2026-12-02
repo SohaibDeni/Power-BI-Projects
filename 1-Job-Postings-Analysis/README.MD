@@ -16,7 +16,7 @@ This report helps job seekers, career advisors, and market analysts answer three
 ## Dashboard Previews
 
 ### 1. Market Overview & Hiring Trends
-![Market Overview](Images\Page_1.png)
+![Market Overview](Images\Page_1.png) 
 *Tracks overall market volume (**200** total jobs, **74** companies, **5.3** average skills per job), weekly posting momentum, platform distribution, and day-of-week hiring patterns.*
 
 ### 2. In-Demand Skills & Tools Analysis
