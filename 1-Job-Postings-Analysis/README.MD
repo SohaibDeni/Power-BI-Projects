@@ -16,15 +16,15 @@ This report helps job seekers, career advisors, and market analysts answer three
 ## Dashboard Previews
 
 ### 1. Market Overview & Hiring Trends
-![Market Overview](Images\Page_1.png) 
+![Market Overview](Images/Page_1.png) 
 *Tracks overall market volume (**200** total jobs, **74** companies, **5.3** average skills per job), weekly posting momentum, platform distribution, and day-of-week hiring patterns.*
 
 ### 2. In-Demand Skills & Tools Analysis
-![Skills & Tool Demand](Images\Page_2.png)
+![Skills & Tool Demand](Images/Page_2.png)
 *Highlights **1.1K** total skill mentions across postings, ranking the top requested tools (**Excel** leading at **50%** of postings) alongside weekly trend lines and a platform-by-skill breakdown matrix.*
 
 ### 3. Employer & Job Explorer
-![Employer & Job Explorer](Images\Page_3.png)
+![Employer & Job Explorer](Images/Page_3.png)
 *Provides interactive filtering by **Platform**, **Company**, and **Skills**, pairing a Top Hiring Companies ranking with a searchable **Job Listings** directory featuring direct clickable application URLs.*
 
 ---
@@ -41,7 +41,7 @@ This report helps job seekers, career advisors, and market analysts answer three
 
 ## Data Cleaning & ETL (Power Query)
 
-![Power Query ETL](Images\Power_query.png)
+![Power Query ETL](Images/Power_query.png)
 
 Raw weekly job scraping files were cleaned and transformed in **Power Query** using a structured pipeline[cite: 9]:
 * **Consolidation & Filtering:** Combined weekly collection extracts, expanded nested records (`Expanded CleanData`), removed unused columns, and filtered out invalid or blank rows.
@@ -52,7 +52,7 @@ Raw weekly job scraping files were cleaned and transformed in **Power Query** us
 
 ## Data Modeling (Star Schema)
 
-![Star Schema Data Model](Images\Star_Schema.png)
+![Star Schema Data Model](Images/Star_Schema.png)
 
 The report is built on a clean **Star Schema** optimized for accurate filtering and fast DAX evaluation:
 * **Fact Tables:** `Fact_JobPostings` (job-level metadata and links) and `Fact_JobSkills` (many-to-many bridge linking `Job_Id` to individual `Tools_&_Skills`).
